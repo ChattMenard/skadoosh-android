@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "335268205790",
+    "project_id": "social-post-499414",
+    "storage_bucket": "social-post-499414.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:335268205790:android:placeholder",
+        "android_client_info": {
+          "package_name": "com.skadoosh.skadoosh"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "335268205790-placeholder.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdGbRODJ_PeUREu4rBpUDQE9aZJsO0hq0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "335268205790-placeholder.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
